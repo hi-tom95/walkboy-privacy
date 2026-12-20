@@ -1,8 +1,8 @@
 # Walkboy Privacy Policy
 
-*Last updated: 8 November 2026*
+*Last updated: 20 December 2026*
 
-Walkboy is a location-based audio guide. When you walk into certain areas (currently Museumsinsel in Berlin), the app plays short audio stories about the places around you. This policy explains what data the app uses and why.
+Walkboy is a location-based audio guide. When you walk into certain areas (currently in central Berlin), the app plays short audio stories about the places around you. This policy explains what data the app uses and why.
 
 ## Who is responsible
 
